@@ -3,8 +3,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Footer from "./site";
 
 // 👉 Replace with your real links and video
-const ANDROID_URL = "/Bid-It-Win-It.apk"; // put your android apk in /public/Bid-It-Win-It.apk
-const VIDEO_SRC = "/gameplay.mp4"; // put your video in /public/gameplay.mp4
+const ANDROID_URL =
+  "https://github.com/zeeshujunaid/BidItWinIt/releases/download/Bid-it-win-it/Bid-It-Win-It.apk"; // put your android apk in /public/Bid-It-Win-It.apk
+const VIDEO_SRC =
+  "https://res.cloudinary.com/dudx3of1n/video/upload/v1795792721/gameplay_wd5kam.mp4"; // put your video in /public/gameplay.mp4
 
 /* ---------- Soft UI sounds (Web Audio) ---------- */
 function useSfx() {
