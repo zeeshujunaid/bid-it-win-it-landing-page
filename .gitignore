@@ -20,6 +20,9 @@
 # production
 /build
 
+public/Bid-It-Win-It.apk
+public/gameplay.mp4
+
 # misc
 .DS_Store
 *.pem

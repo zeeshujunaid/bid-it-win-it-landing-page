@@ -265,29 +265,21 @@ function LiveAuction() {
 }
 
 function GameplayVideo() {
-  const [failed, setFailed] = useState(false);
   return (
-    <div className="phone">
-      <div className="notch" />
-      {failed ? (
-        <div className="video-empty">
-          <strong>Your gameplay video goes here</strong>
-          <span>
-            Add it as <code>public/gameplay.mp4</code>
-          </span>
-        </div>
-      ) : (
-        <video
-          src={VIDEO_SRC}
-          autoPlay
-          muted
-          loop
-          playsInline
-          controls
-          onError={() => setFailed(true)}
-        />
-      )}
-    </div>
+    <video
+      src={VIDEO_SRC}
+      autoPlay
+      muted
+      loop
+      playsInline
+      controls
+      style={{
+        width: "100%",
+        height: "auto",
+        borderRadius: "16px",
+        display: "block",
+      }}
+    />
   );
 }
 
