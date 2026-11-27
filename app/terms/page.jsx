@@ -1,4 +1,3 @@
-"use client";
 import { LegalPage, SITE } from "../site";
 
 export const metadata = { title: "Terms of Service – Bid It Win It" };

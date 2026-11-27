@@ -73,9 +73,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="foot-bottom">
-          <span>
-            © {new Date().getFullYear()} {SITE.name}. All rights reserved.
-          </span>
+          <span>© 2026 {SITE.name}. All rights reserved. </span>
           <span>
             Bid It Win It is a game for entertainment. Coins have no real-world
             value.
