@@ -4,9 +4,9 @@ import Footer from "./site";
 
 // 👉 Replace with your real links and video
 const ANDROID_URL =
-  "https://github.com/zeeshujunaid/BidItWinIt/releases/download/Bid-it-win-it/Bid-It-Win-It.apk"; // put your android apk in /public/Bid-It-Win-It.apk
+  "https://github.com/zeeshujunaid/BidItWinIt/releases/download/BID-IT-WIN-IT-V2.0.0/Bid-IT-Win-IT.apk"; // put your android apk in /public/Bid-It-Win-It.apk
 const VIDEO_SRC =
-  "https://res.cloudinary.com/dudx3of1n/video/upload/v1795792721/gameplay_wd5kam.mp4"; // put your video in /public/gameplay.mp4
+  "https://player.cloudinary.com/embed/?cloud_name=dudx3of1n&public_id=Screen_Recording_20261203_204552_BidItWinIt_1_y3y9b4"; // put your video in /public/gameplay.mp4
 
 /* ---------- Soft UI sounds (Web Audio) ---------- */
 function useSfx() {
@@ -268,20 +268,23 @@ function LiveAuction() {
 
 function GameplayVideo() {
   return (
-    <video
-      src={VIDEO_SRC}
-      autoPlay
-      muted
-      loop
-      playsInline
-      controls
-      style={{
-        width: "100%",
-        height: "auto",
-        borderRadius: "16px",
-        display: "block",
-      }}
-    />
+    <div className="phone-mockup">
+      <div className="phone-screen">
+        <div className="phone-notch">
+          <span></span>
+        </div>
+
+        <iframe
+          src={VIDEO_SRC}
+          title="Bid It Win It Gameplay"
+          allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+          allowFullScreen
+          className="phone-video"
+        />
+
+        <div className="phone-home-indicator"></div>
+      </div>
+    </div>
   );
 }
 
@@ -342,7 +345,7 @@ const FAQ = [
   ],
   [
     "Which devices are supported?",
-    "Android and iPhone. Use the download buttons on this page.",
+    "Android Use the download buttons on this page.",
   ],
 ];
 
